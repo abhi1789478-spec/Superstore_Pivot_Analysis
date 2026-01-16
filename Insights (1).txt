@@ -1,0 +1,6 @@
+
+1. Technology category generates the highest total sales.
+2. West region contributes the maximum revenue.
+3. Consumer segment dominates sales across regions.
+4. Furniture category shows lower profit margins.
+5. Central region is the weakest performing region.
